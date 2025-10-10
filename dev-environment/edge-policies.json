@@ -1,0 +1,40 @@
+{
+   "chromeMetadata": {
+      "OS": "Linux",
+      "application": "Microsoft Edge",
+      "revision": "dacf8970964a0040f03c3a037b4a77ab6f2ae009",
+      "version": "140.0.3421.0 (Official build) dev  (64-bit)"
+   },
+   "policyValues": {
+      "chrome": {
+         "name": "Microsoft Edge Policies",
+         "policies": {
+            "DefaultBrowserSettingEnabled": {
+               "error": "Unknown policy.",
+               "level": "mandatory",
+               "scope": "machine",
+               "source": "platform",
+               "value": false
+            },
+            "SmartScreenEnabled": {
+               "level": "mandatory",
+               "scope": "machine",
+               "source": "platform",
+               "value": false
+            }
+         }
+      },
+      "extensions": {
+      },
+      "precedence": {
+         "name": "Policy Precedence",
+         "policies": {
+         },
+         "precedenceOrder": [ "Platform machine", "Cloud machine", "Platform user", "Cloud user" ]
+      }
+   },
+   "status": {
+      "user": {
+      }
+   }
+}

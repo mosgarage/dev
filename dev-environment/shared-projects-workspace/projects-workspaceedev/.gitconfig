@@ -1,0 +1,35 @@
+[user]
+	name = officialmofabs
+	email = officialmofabs@outlook.com
+	name = Moses
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+[init]
+	defaultBranch = master
+[core]
+	editor = code --wait
+	autocrlf = input
+[credential]
+	helper = 
+	helper = /usr/local/bin/git-credential-manager
+	credentialStore = gpg
+[credential "https://dev.azure.com"]
+	useHttpPath = true
+[safe]
+        directory = /home/officialmofabs/.mosgarage
+        directory = /home/officialmofabs/.devcontainer
+        directory = /home/officialmofabs/.ssh
+        directory = /home/officialmofabs/project
+        directory = /srv/git
+        directory = /media/home/officialmofabs/homedev
+        directory = /media/officialmofabs/5943d3e3-0afe-4989-aef3-5433b5c5cd721/home
+	directory = /home/officialmofabs/dev-git/daytona/daytona-installer
